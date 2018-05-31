@@ -9,6 +9,6 @@ Tantalus creek needs to be completely added to the program, and this is going to
 Tantalus creek will eventually be pulling data from a satellite mid-July, and the program will need to be updated to pull data from the feed.
 
 5/31/2018
->Started to upload and format the software manual.
->Tantalus Creek in the works
->Cloned project to USGS OpenSource on GitLab (need to submit proposal for public access)
+-Started to upload and format the software manual.
+-Tantalus Creek in the works
+-Cloned project to USGS OpenSource on GitLab (need to submit proposal for public access)
