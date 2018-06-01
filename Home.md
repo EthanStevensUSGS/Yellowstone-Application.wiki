@@ -14,3 +14,10 @@ Tantalus creek will eventually be pulling data from a satellite mid-July, and th
 - Started to upload and format the software manual.
 - Tantalus Creek in the works
 - Cloned project to USGS OpenSource on GitLab (need to submit proposal for public access)
+
+**6/1/2018**
+- Snake Data Updated
+- Falls R. Site Data added (note no water year or average data, not enough history)
+- Server & Ui updates pushed, Falls implemented, Snake data range changed.
+- Software Manual On Github in Readme.md
+- Hyperlinks bug fixed
