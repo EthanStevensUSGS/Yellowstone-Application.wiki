@@ -21,3 +21,6 @@ Tantalus creek will eventually be pulling data from a satellite mid-July, and th
 - Server & Ui updates pushed, Falls implemented, Snake data range changed.
 - Software Manual On Github in Readme.md
 - Hyperlinks bug fixed
+- Water year info put into bar graph in server.R (not pushed to master)
+- Tantalus Creek implemented in server (not pushed to master)
+- To-Do, find if we want water year data for more than just chloride.
