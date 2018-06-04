@@ -27,4 +27,9 @@ Tantalus creek will eventually be pulling data from a satellite mid-July, and th
 
 **6/4/2018**
 - Bar Graph used to solve bug and data clarity issues for water year (Not Pushed)
-- Work began on on creating water years for all constituents 
+- Work began on on creating water years for all constituents.
+    *  In order to do this we need to streamline the water years feature so that 
+during future updates (new correlations), we do not need to re-calculate the water years. 
+We are changing the SiteWater-Years input file to raw data separated into years, and calculating
+total loads based on the constituent selected. The concern of this is the effect it may have on benchmarks and run time
+but this has yet to be tested.
