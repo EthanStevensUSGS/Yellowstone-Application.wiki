@@ -33,3 +33,5 @@ during future updates (new correlations), we do not need to re-calculate the wat
 We are changing the SiteWater-Years input file to raw data separated into years, and calculating
 total loads based on the constituent selected. The concern of this is the effect it may have on benchmarks and run time
 but this has yet to be tested.
+
+Update: Total bench marked time added with new feature, 1.75s, proceeding with overhaul.
