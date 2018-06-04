@@ -24,3 +24,7 @@ Tantalus creek will eventually be pulling data from a satellite mid-July, and th
 - Water year info put into bar graph in server.R (not pushed to master)
 - Tantalus Creek implemented in server (not pushed to master)
 - To-Do, find if we want water year data for more than just chloride.
+
+**6/4/2018**
+- Bar Graph used to solve bug and data clarity issues for water year (Not Pushed)
+- Work began on on creating water years for all constituents 
