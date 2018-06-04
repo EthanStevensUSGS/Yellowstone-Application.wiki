@@ -35,3 +35,6 @@ total loads based on the constituent selected. The concern of this is the effect
 but this has yet to be tested.
 
 Update: Total bench marked time added with new feature, 1.75s, proceeding with overhaul.
+
+- Madison, Yellowstone, Fire-hole (WY), and Gibbon R. all have updated Water Year Input Files, work successfully with
+all constituents. Nothing has been uploaded to the update branch, still a lot to push to master. 
