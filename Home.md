@@ -42,3 +42,4 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 **6/5/2018**
 - Work continues on getting the rest of the river sites updated Water Year Files to be compatible with new water year constituent code.
 - All River sites excluding Firehole Old Faithful (No Data) and Falls R. (Not enough Data), have been updated to include new water year constituent compatible input files. (not yet pushed)
+- Ethan- Tantalus Updates became too outdated for pull request, being used for understanding of program, will be delted in several days. Ethan-6/5 Updates will be pushed later in day.
