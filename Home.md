@@ -38,3 +38,6 @@ Update: Total bench marked time added with new feature, 1.75s, proceeding with o
 
 - Madison, Yellowstone, Fire-hole (WY), and Gibbon R. all have updated Water Year Input Files, work successfully with
 all constituents. Nothing has been uploaded to the update branch, still a lot to push to master. 
+
+**6/5/2018**
+-Work continues on getting the rest of the river sites updated Water Year Files to be compatible with new water year constituent code.
