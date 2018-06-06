@@ -48,7 +48,7 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 **6/6/2018**
 - Work continues with data updates, Madison, Firehole, and Tantalus 
 - Updates being put in Ethan 6/5 update branch
-- Server.R updates (to be pushed today)
+- Server.R updates (to be pulled today)
   * More robust overlap function, relies on offline data function for user input errors
   * All constituent water years implemented (bar graph & new input files)
   * Tantalus Creek implemented
@@ -58,3 +58,6 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
   * License as deemed necessary by USGS in own branch 
   * Tantalus data (Offline, Avg, Year) 
   * Constituent water year compatible input files, raw data separated into water years instead of previously calculated.
+- Software Manual (TBP)
+  * Information on new water year functions added
+  * Clarifying improvements to overlap function 
