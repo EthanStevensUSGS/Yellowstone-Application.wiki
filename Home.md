@@ -52,6 +52,7 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
   * More robust overlap function, relies on offline data function for user input errors
   * All constituent water years implemented (bar graph & new input files)
   * Tantalus Creek implemented
+  * Notification to user upon requesting dates out of range, start of robust error handling.
 - Ui.R updates (TBP)
   * Only compatibility with new Tantalus site. 
 - File Updates (TBP)
