@@ -58,6 +58,7 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
   * License as deemed necessary by USGS in own branch 
   * Tantalus data (Offline, Avg, Year) 
   * Constituent water year compatible input files, raw data separated into water years instead of previously calculated.
+  * Firehole Data Updated, more offline data.
 - Software Manual (TBP)
   * Information on new water year functions added, function and input file changes
   * Clarifying improvements to overlap function 
