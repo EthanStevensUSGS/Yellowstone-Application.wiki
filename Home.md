@@ -44,3 +44,17 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 - All River sites excluding Firehole Old Faithful (No Data) and Falls R. (Not enough Data), have been updated to include new water year constituent compatible input files. (not yet pushed)
 - Ethan- Tantalus Updates became too outdated for pull request, being used for understanding of program, will be delted in several days. Ethan-6/5 Updates will be pushed later in day.
 - License Added, USGS code.
+
+**6/6/2018**
+- Work continues with data updates, Madison, Firehole, and Tantalus 
+- Updates being put in Ethan 6/5 update branch
+- Server.R updates (to be pushed today)
+  * More robust overlap function, relies on offline data function for user input errors
+  * All constituent water years implemented (bar graph & new input files)
+  * Tantalus Creek implemented
+- Ui.R updates (TBP)
+  * Only compatibility with new Tantalus site. 
+- File Updates (TBP)
+  * License as deemed necessary by USGS in own branch 
+  * Tantalus data (Offline, Avg, Year) 
+  * Constituent water year compatible input files, raw data separated into water years instead of previously calculated.
