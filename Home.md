@@ -74,3 +74,4 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 ###### Done
 - Updated software manual with improvements to the "addition of sites" tutorial
 - Old Faithful offline data, and water years implemented (not in branch yet)
+- Updated GitHub Read.md photos for new manual
