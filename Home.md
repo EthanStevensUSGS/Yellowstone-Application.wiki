@@ -63,3 +63,10 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 - Software Manual (TBP)
   * Information on new water year functions added, function and input file changes
   * Clarifying improvements to overlap function 
+
+**6/7/2018**
+- Old faithful data being added today
+- User error handling improvements 
+- Pull branches
+- Update Software Manual with any additions
+- Maybe release of V1.0.0
