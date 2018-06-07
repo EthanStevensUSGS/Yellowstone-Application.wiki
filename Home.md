@@ -65,8 +65,12 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
   * Clarifying improvements to overlap function 
 
 **6/7/2018**
+###### To-Do
 - Old faithful data being added today
 - User error handling improvements 
 - Pull branches
 - Update Software Manual with any additions
 - Maybe release of V1.0.0
+###### Done
+- Updated software manual with improvements to the "addition of sites" tutorial
+- Old Faithful offline data, and water years implemented (not in branch yet)
