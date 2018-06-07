@@ -75,3 +75,5 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 - Updated software manual with improvements to the "addition of sites" tutorial
 - Old Faithful offline data, and water years implemented (not in branch yet)
 - Updated GitHub Read.md photos for new manual
+
+Deployed code today to shiny app servers, some performance issues and bugs, will be addressed tmro.
