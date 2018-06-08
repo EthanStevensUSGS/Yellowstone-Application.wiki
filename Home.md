@@ -77,3 +77,6 @@ all constituents. Nothing has been uploaded to the update branch, still a lot to
 - Updated GitHub Read.md photos for new manual
 
 Deployed code today to shiny app servers, some performance issues and bugs, will be addressed tmro.
+
+**6/8/2018**
+- Yellowstone Deploy Crashing Bug fixed, see [Issue 14](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/14)
