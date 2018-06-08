@@ -82,3 +82,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Yellowstone Deploy Crashing Bug fixed, see [Issue 14](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/14)
 - Ethan 6/5 Updates Pulled, see [Updates 6/8](https://github.com/EthanStevensUSGS/Yellowstone-Application/pull/15) for details
 - Software Manual Polishing
+- For the future, we would like a more robust input file system (automatic updating, less formatting)
