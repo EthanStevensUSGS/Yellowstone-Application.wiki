@@ -84,5 +84,9 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Software Manual Polishing
 - For the future, we would like a more robust input file system (automatic updating, less formatting)
 
-**6/9/2018**
+**6/11/2018**
 - Software manual editing.
+
+**6/12/2018**
+- Citations and package section in manual
+- Software manual revising 
