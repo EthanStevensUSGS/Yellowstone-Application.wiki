@@ -88,5 +88,5 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Software manual editing.
 
 **6/12/2018**
-- Citations and package section in manual
+- Citations and package section in manual (pulled)
 - Software manual revising 
