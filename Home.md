@@ -90,3 +90,7 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 **6/12/2018**
 - Citations and package section in manual (pulled)
 - Software manual revising 
+
+**6/18/2018**
+-Final revisions to manual
+-Requesting push to USGS repository
