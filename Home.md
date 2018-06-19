@@ -92,9 +92,9 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Software manual revising 
 
 **6/18/2018**
--Final revisions to manual
--Requesting push to USGS repository
+- Final revisions to manual
+- Requesting push to USGS repository
 
 **6/19/2018**
--Pre-release v1.0.0-beta 
--Waiting on meta-data publication and director approval before v1.0.0
+- Pre-release v1.0.0-beta 
+- Waiting on meta-data publication and director approval before v1.0.0
