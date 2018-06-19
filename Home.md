@@ -98,3 +98,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 **6/19/2018**
 - Pre-release v1.0.0-beta 
 - Waiting on meta-data publication and director approval before v1.0.0
+- Researching machine-learning in R to possibly implement predictions into the program.
