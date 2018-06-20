@@ -99,3 +99,8 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Pre-release v1.0.0-beta 
 - Waiting on meta-data publication and director approval before v1.0.0
 - Researching machine-learning in R to possibly implement predictions into the program.
+
+**6/20/2018**
+- Imported repository to GitLab
+- Updated Manual to include section 9, Addition of Constituents 
+- Waiting on USGS approval + meta-data publication
