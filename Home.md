@@ -105,3 +105,6 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Updated Manual to include section 9, Addition of Constituents 
 - Waiting on USGS approval + meta-data publication
 - [Bug fix](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/19), in Updates v1.0.1-beta (NP)
+
+**6/21/2018**
+- UI enhancements 
