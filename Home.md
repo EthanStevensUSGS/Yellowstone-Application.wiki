@@ -108,3 +108,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 
 **6/21/2018**
 - UI enhancements 
+- v1.1.0-beta TBP tomorrow 
