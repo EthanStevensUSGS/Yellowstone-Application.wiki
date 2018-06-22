@@ -111,4 +111,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - v1.1.0-beta TBP tomorrow 
 
 **6/22/2018**
--v1.1.0-beta pushed
+- v1.1.0-beta pushed
