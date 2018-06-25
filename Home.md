@@ -109,3 +109,6 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 **6/22/2018**
 - v1.1.0-beta pushed
 - Bug found in v1.1.0-beta, v1.2.0-beta pushed
+
+**6/25/2018**
+- Yellowstone Corwin Springs site SC down since early 6/22/2018
