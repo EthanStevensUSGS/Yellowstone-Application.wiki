@@ -120,4 +120,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - [v1.2.1-beta](https://github.com/EthanStevensUSGS/Yellowstone-Application/releases/tag/v1.2.1-beta) released. 
 
 **6/29/2018**
-Attempting to fix graphics bug with longer load time for overlay on scatter plot.
+- Attempting to fix [graphics bug](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/5) with longer load time for overlay on scatter plot.
