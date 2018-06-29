@@ -118,3 +118,6 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Ui Bug fix, Sciencbase logo incorrectly called.
 - Error handling improved for NWIS site problems. 
 - [v1.2.1-beta](https://github.com/EthanStevensUSGS/Yellowstone-Application/releases/tag/v1.2.1-beta) released. 
+
+**6/29/2018**
+Attempting to fix graphics bug with longer load time for overlay on scatter plot.
