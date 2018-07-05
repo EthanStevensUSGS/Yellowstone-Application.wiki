@@ -121,3 +121,7 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 
 **6/29/2018**
 - Attempting to fix [graphics bug](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/5) with longer load time for overlay on scatter plot.
+
+**7/5/2018**
+- Tantalus creek telemetry system being installed 7/22-7/25/2018
+- Starting change of data for Tantalus Creek to isi-data center.
