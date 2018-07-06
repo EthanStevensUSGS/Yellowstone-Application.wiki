@@ -130,3 +130,4 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Tantalus Creek Satellite connection established, and implemented data access in program, not on GitHub yet.
 - Will not push to master or branch until telemetry system has been installed ~7/22.
 - Need to update security for ISI database access, currently allowing user to see test account with no privileges 
+- Overlapping data function for Tantalus not implemented yet, waiting for install. 
