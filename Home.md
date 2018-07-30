@@ -131,3 +131,6 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Will not push to master or branch until telemetry system has been installed ~7/22.
 - Need to update security for ISI database access, currently allowing user to see test account with no privileges 
 - Overlapping data function for Tantalus not implemented yet, waiting for install. 
+
+**7/30/208**
+- Tantalus Creek site telemetry system was installed, semi implemented into program, will need some work.
