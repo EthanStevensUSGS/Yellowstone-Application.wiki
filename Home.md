@@ -132,5 +132,11 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Need to update security for ISI database access, currently allowing user to see test account with no privileges 
 - Overlapping data function for Tantalus not implemented yet, waiting for install. 
 
-**7/30/208**
+**7/30/2018**
 - Tantalus Creek site telemetry system was installed, semi implemented into program, will need some work.
+
+
+**10/17/2018**
+- Tantalus Creek Update fully completed and merged with master branch (Offline/Satellite/Online)
+- UI bug fix regarding not publishing GitHubLogo upon deploy
+- More offline data to be added in future.
