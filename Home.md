@@ -2,8 +2,6 @@ Welcome to the Yellowstone-Application wiki!
 
 Currently hosted at https://yellowstoneparkloads.shinyapps.io/HybridProgram/
 
-Tantalus creek will eventually be pulling data from a satellite mid-July, and the program will need to be updated to pull data from the feed.
-
 ## Log
 
 **5/31/2018**
