@@ -138,3 +138,9 @@ Deployed code today to shiny app servers, some performance issues and bugs, will
 - Tantalus Creek Update fully completed and merged with master branch (Offline/Satellite/Online)
 - UI bug fix regarding not publishing GitHubLogo upon deploy
 - More offline data to be added in future.
+
+**12/19/2018**
+- Updates to nearly all the offline data files (addition of data)
+- SC/Dis plots newly colored, new symbols
+- Falls R. water year added.
+- Tantalus site down, needs to be fixed before V2.0-Beta Release
