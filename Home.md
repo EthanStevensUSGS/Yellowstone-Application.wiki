@@ -1,6 +1,6 @@
 Welcome to the Yellowstone-Application wiki!
 
-Currently hosted at https://yellowstoneparkloads.shinyapps.io/HybridProgram/
+Currently hosted at https://yellowstoneparkloads.shinyapps.io/yellowstone-application/
 
 **12/19/2018**
 - Tantalus site down, needs to be fixed before V2.0-Beta Release
