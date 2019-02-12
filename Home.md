@@ -5,6 +5,7 @@ Currently hosted at https://yellowstoneparkloads.shinyapps.io/yellowstone-applic
 **2/12/2019**
 - Tantalus Site fixed see [issue #28](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/28)(resolved) 
 - NWIS site had update, see [issue #27](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/27)(resolved)
+- These fixes in SatBug&Tantlus_Update branch to be merged with master after approval of code checks.
 
 **12/19/2018**
 - Tantalus site down, needs to be fixed before V2.0-Beta Release
