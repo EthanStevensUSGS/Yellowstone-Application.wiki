@@ -2,6 +2,10 @@ Welcome to the Yellowstone-Application wiki!
 
 Currently hosted at https://yellowstoneparkloads.shinyapps.io/yellowstone-application/
 
+**2/12/2019**
+- Tantalus Site fixed see issue (resolved in 
+- NWIS site had update, see issue (resolved in 
+
 **12/19/2018**
 - Tantalus site down, needs to be fixed before V2.0-Beta Release
 - Falls R. water year added.
