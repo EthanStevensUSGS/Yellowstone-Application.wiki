@@ -2,6 +2,9 @@ Welcome to the Yellowstone-Application wiki!
 
 Currently hosted at https://yellowstoneparkloads.shinyapps.io/yellowstone-application/
 
+**2/14/2019**
+- The merge of SatBug&Tantlus_Update branch is on hold due to an issue with a [bug fix](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/28) causing another issue. Issue #28 re-opened.
+
 **2/12/2019**
 - Tantalus Site fixed see [issue #28](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/28)(resolved) 
 - NWIS site had update, see [issue #27](https://github.com/EthanStevensUSGS/Yellowstone-Application/issues/27)(resolved)
